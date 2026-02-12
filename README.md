@@ -1,0 +1,1 @@
+A haptic compass belt worn to silently signal direction and orient the user. Employs a CMPS12 tilt-compensated digital compass and the Raspberry Pi Pico 2 microcontroller.
